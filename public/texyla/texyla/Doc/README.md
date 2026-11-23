@@ -1,5 +1,3 @@
-Tady je nový `README.md` s **opraveným stromem** podle skutečné struktury (`public/texyla/` = balíček, `demo.php` je jeho součástí).
-
 ### 📄 `README.md`
 
 ```markdown
