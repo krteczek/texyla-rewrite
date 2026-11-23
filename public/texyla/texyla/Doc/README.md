@@ -1,7 +1,9 @@
 ### 📄 `README.md`
 
 ```markdown
-# Texyla (rewrite)
+# TexyLA (rewrite)
+
+Texy! Light Accessible
 
 Editor k textarey pro [Texy!](https://texy.info) syntaxi s náhledem vygenerovaného HTML.
 
