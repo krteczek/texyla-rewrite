@@ -1,0 +1,45 @@
+Texyla/
+│
+├── Texyla/                         # Vlastní přenositelný balíček
+│   │
+│   ├── PHP/
+│   │   │
+│   │   ├── Editor/                 # PHP API editoru
+│   │   │   ├── Editor.php
+│   │   │   └── EditorConfig.php
+│   │   │
+│   │   ├── Texy/                   # Komunikace s Texy 4
+│   │   │   ├── TexyAdapter.php
+│   │   │   └── TexyConfig.php
+│   │   │
+│   │   ├── Processing/             # Zpracování textu
+│   │   │   ├── Processor.php
+│   │   │   └── Result.php
+│   │   │
+│   │   ├── Endpoint/               # HTTP rozhraní
+│   │   │   ├── Endpoint.php
+│   │   │   ├── Request.php
+│   │   │   └── Response.php
+│   │   │
+│   │   ├── Factory.php
+│   │   └── ...
+│   │
+│   ├── Js/
+│   │   ├── texyla.js
+│   │   ├── buttons.js
+│   │   └── order.js
+│   │
+│   ├── themes/
+│   │   ├── default/
+│   │   └── classic/
+│   │
+│   ├── doc/
+│   │
+│   └── composer.json
+│
+├── demo.php
+├── demo.txt
+├── demoTexyCleaner.php
+├── demoTexyProfiles.php
+│
+└── README.md
